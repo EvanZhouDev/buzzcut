@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+dist/
+build/
+*.egg-info/
+
+# Local media and generated Buzzcut workspaces.
+inputs/
+outputs/
+*.buzzcut/
+*.buzzcut.segments/
+*.buzzcut.mp4
+*.mp4
+*.mov
+*.mkv
+*.wav
